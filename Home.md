@@ -15,5 +15,3 @@
 - [Các tính năng cốt lõi (MVP Features)](./MVP-Features)  
 - [Luồng người dùng (User Flows)](./User-Flows)
 ***
-
-© 2025 - Nhóm 9 L01 | Dự án **ClassTrack**
