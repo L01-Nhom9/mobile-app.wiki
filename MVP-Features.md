@@ -79,3 +79,7 @@ Bảo đảm minh bạch quy trình, giảm nhu cầu trao đổi ngoài hệ th
 
 **MVP-6 — Báo cáo chuyên cần (CSV).**  
 Tạo đầu ra định lượng cho giảng viên và nhà trường (tổng hợp theo lớp/sinh viên, xuất CSV), phục vụ đánh giá chuyên cần và là bằng chứng giá trị rõ ràng khi nghiệm thu/báo cáo.
+
+---
+
+[⬅ Quay lại Trang chủ (Home)](Home)
