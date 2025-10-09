@@ -109,3 +109,5 @@ Mục tiêu là **chuẩn hóa quy trình xin nghỉ**, giúp hệ thống tự 
    - Hệ thống tự động chuyển sinh viên đến trang **“Lịch sử đơn nghỉ”** để theo dõi trạng thái.
 
 ---
+
+[⬅ Quay lại Trang chủ (Home)](Home)
