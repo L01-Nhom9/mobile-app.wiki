@@ -1,5 +1,5 @@
 # Business Model Canvas
-<img width="1461" height="746" alt="image" src="https://github.com/user-attachments/assets/99111cec-c2f2-493c-8b59-b92e12c84587" />
+<img width="1495" height="803" alt="image" src="https://github.com/user-attachments/assets/a780ac54-ba1f-4abc-bebc-96ff3f4c88ba" />
 
 ## 🧭 Unique Value Proposition
 Khác với các hệ thống LMS hiện hành chỉ hỗ trợ điểm danh và thông báo, **ứng dụng của nhóm tập trung chuyên sâu vào quy trình xin nghỉ học** — một nhu cầu thực tế nhưng chưa được số hóa hiệu quả.  
